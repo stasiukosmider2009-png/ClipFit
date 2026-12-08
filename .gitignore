@@ -1,0 +1,6 @@
+node_modules
+dist
+.tools
+public/ffmpeg
+Start-ClipFit.bat
+*.local
