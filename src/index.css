@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    color-scheme: dark;
+  }
+
+  body {
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #0e1013;
+    background-image: radial-gradient(ellipse 80% 50% at 50% -15%, rgba(59, 130, 246, 0.08), transparent 70%);
+    color: #eceff4;
+    min-height: 100vh;
+  }
+}
+
+/* Tactile hardware-inspired surfaces: real bevels, inset wells, crisp 1px edges — zero AI neon */
+.surface-panel {
+  background: linear-gradient(180deg, #1a1d23 0%, #15181d 100%);
+  border: 1px solid #2a2e38;
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.06),
+    0 8px 24px -8px rgba(0, 0, 0, 0.55),
+    0 2px 6px 0 rgba(0, 0, 0, 0.35);
+}
+
+.surface-inset {
+  background-color: #0f1115;
+  border: 1px solid #232730;
+  box-shadow:
+    inset 0 2px 5px 0 rgba(0, 0, 0, 0.55),
+    0 1px 0 0 rgba(255, 255, 255, 0.03);
+}
+
+.btn-bevel {
+  background: linear-gradient(180deg, #232730 0%, #1b1e26 100%);
+  border: 1px solid #323744;
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.08),
+    0 2px 4px 0 rgba(0, 0, 0, 0.35);
+  transition: all 140ms ease;
+}
+
+.btn-bevel:hover {
+  background: linear-gradient(180deg, #2a2f3a 0%, #21252f 100%);
+  border-color: #414858;
+}
+
+.btn-bevel:active {
+  transform: translateY(1px);
+  box-shadow: inset 0 2px 4px 0 rgba(0, 0, 0, 0.45);
+}
+
+.btn-primary-bevel {
+  background: linear-gradient(180deg, #4b8df8 0%, #2f74eb 100%);
+  border: 1px solid #2563eb;
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.28),
+    inset 0 -1px 0 0 rgba(0, 0, 0, 0.25),
+    0 4px 12px -2px rgba(37, 99, 235, 0.35),
+    0 2px 4px 0 rgba(0, 0, 0, 0.4);
+  transition: all 140ms ease;
+}
+
+.btn-primary-bevel:hover {
+  background: linear-gradient(180deg, #5a98f9 0%, #3b82f6 100%);
+  border-color: #3b82f6;
+}
+
+.btn-primary-bevel:active {
+  transform: translateY(1px);
+  background: linear-gradient(180deg, #2f74eb 0%, #2563eb 100%);
+  box-shadow: inset 0 2px 4px 0 rgba(0, 0, 0, 0.35);
+}
+
+.tile-bevel {
+  background: linear-gradient(180deg, #1d2028 0%, #161920 100%);
+  border: 1px solid #2a2f3a;
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.05),
+    0 2px 5px 0 rgba(0, 0, 0, 0.3);
+  transition: all 140ms ease;
+}
+
+.tile-bevel:hover {
+  background: linear-gradient(180deg, #232731 0%, #1b1f27 100%);
+  border-color: #3b4252;
+}
+
+.tile-bevel-active {
+  background: linear-gradient(180deg, #3b82f6 0%, #2563eb 100%);
+  border: 1px solid #60a5fa;
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.3),
+    inset 0 -1px 0 0 rgba(0, 0, 0, 0.25),
+    0 4px 12px -2px rgba(37, 99, 235, 0.35);
+}
+
+/* Warm anodized amber/gold hardware accent strictly for Pro Studio badges & controls */
+.badge-pro-bevel {
+  background: linear-gradient(180deg, #d97706 0%, #b45309 100%);
+  border: 1px solid #f59e0b;
+  color: #fffbeb;
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.28),
+    0 2px 4px 0 rgba(0, 0, 0, 0.35);
+}
+
+.panel-pro-studio {
+  background: linear-gradient(180deg, #1d1e24 0%, #15171d 100%);
+  border: 1px solid #3a3224;
+  box-shadow:
+    inset 0 1px 0 0 rgba(245, 158, 11, 0.14),
+    0 8px 24px -8px rgba(0, 0, 0, 0.6),
+    0 2px 6px 0 rgba(0, 0, 0, 0.35);
+}
+
